@@ -24,19 +24,22 @@ Provides a high-level assessment of revenue, net income, growth indicators, hist
 
 ### 2. Profitability Analysis
 
-![Profitability Analysis](screenshots/profitability-analysis.png)
+<img width="1293" height="731" alt="image" src="https://github.com/user-attachments/assets/ebe63fc0-95ca-40de-82a8-ac74446c6aa6" />
+
 
 Evaluates earnings and operating efficiency through net profit margin, pre-tax margin, efficiency ratio, net income, and year-over-year performance.
 
 ### 3. Financial Health
 
-![Financial Health](screenshots/financial-health.png)
+<img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/d787b293-4ee9-48ec-82fb-4ef8a1720ed2" />
+
 
 Examines balance sheet strength, capital structure, total assets, total liabilities, shareholders' equity, and liabilities-to-equity ratio.
 
 ### 4. Cash Flow Analysis
 
-![Cash Flow Analysis](screenshots/cash-flow-analysis.png)
+<img width="1301" height="735" alt="image" src="https://github.com/user-attachments/assets/b9df9be0-e6b0-484f-ac63-5c4b9f5a3c10" />
+
 
 Evaluates operating, investing, financing, and free cash flow to assess cash generation and financial sustainability.
 
