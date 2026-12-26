@@ -17,7 +17,8 @@ Financial information is often distributed across extensive annual reports and r
 
 ### 1. Executive Overview
 
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](<img width="1277" height="730" alt="Screenshot 2026-12-26 170339" src="https://github.com/user-attachments/assets/e0510134-32e6-4355-b3c8-0c1d4850e8eb" />
+)
 
 Provides a high-level assessment of revenue, net income, growth indicators, historical trends, peer benchmarking, and dynamic financial insights.
 
