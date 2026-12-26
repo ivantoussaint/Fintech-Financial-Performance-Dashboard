@@ -165,7 +165,8 @@ Fintech--Financial-Performance-Dashboard/
 
 ## Explore the Dashboard
 
-- [Download Power BI Dashboard](dashboard/Fintech_Financial_Performance.pbix)
+- [Download Power BI Dashboard](
+)
 - [View PDF Report](dashboard/Fintech_Financial_Performance.pdf)
 
 To explore the interactive report locally, download the PBIX file, open it in Microsoft Power BI Desktop, select a company and fiscal year, and navigate between the four analytical pages.
